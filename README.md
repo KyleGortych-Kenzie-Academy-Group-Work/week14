@@ -1,6 +1,6 @@
 <div align="right">
  
-![week 14](https://img.shields.io/github/actions/workflow/status/Kyle-Gortych-Kenzie-Group-Work-T3/Week14/main.yml?label=main) ![week 14](https://img.shields.io/github/actions/workflow/status/Kyle-Gortych-Kenzie-Group-Work-T3/Week14/original.yml?label=original)
+[![week14 main](https://img.shields.io/github/actions/workflow/status/KyleGortych-Kenzie-Academy-Group-Work/week14/main.yml?branch=main&label=main)](https://github.com/KyleGortych-Kenzie-Academy-Group-Work/week14/actions/workflows/main.yml) [![week14 original](https://img.shields.io/github/actions/workflow/status/KyleGortych-Kenzie-Academy-Group-Work/week14/original.yml?branch=original&label=original)](https://github.com/KyleGortych-Kenzie-Academy-Group-Work/week14/actions/workflows/original.yml)
 
 </div>
 
